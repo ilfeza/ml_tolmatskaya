@@ -1,0 +1,16 @@
+data_combined
+.venv
+__pycache__
+data
+/laba_1/experiments/runs/20251029_221740/
+/laba_1/experiments/runs/20251029_222034/
+/laba_1/experiments/runs/20251029_222138/
+/laba_1/experiments/runs/20251029_222445/
+/laba_1/experiments/runs/20251029_222747/
+/laba_1/experiments/runs/20251029_223254/
+.idea/.gitignore
+.idea/ml.iml
+.idea/modules.xml
+.idea/vcs.xml
+.idea/inspectionProfiles/profiles_settings.xml
+.idea/inspectionProfiles/Project_Default.xml
